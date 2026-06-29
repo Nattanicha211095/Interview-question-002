@@ -9,6 +9,7 @@ A Full Stack Authentication System built with **ASP.NET Core 10 Web API**, **Ang
 - .NET SDK 10
 - Node.js 22+
 - PostgreSQL 16+
+- Docker Desktop
 - Angular CLI 21
 
 ---
@@ -65,7 +66,30 @@ backend/
 frontend/
 │
 └── interview-question-web/
+
+docker-compose.yml
+README.md
 ```
+
+---
+
+# Database Setup (Docker)
+
+This project uses **PostgreSQL** as the database.
+
+Start PostgreSQL:
+
+```bash
+docker compose up -d
+```
+
+Stop PostgreSQL:
+
+```bash
+docker compose down
+```
+
+After the database is running, continue with the Backend Setup below.
 
 ---
 
@@ -249,7 +273,7 @@ Login
 JWT Token
         │
         ▼
-Angular LocalStorage
+Browser Local Storage
         │
         ▼
 HTTP Interceptor
@@ -290,7 +314,7 @@ The following features are recommended for a production environment:
 - Email Verification
 - Password Reset
 - Rate Limiting
-- Docker Compose
+- Dockerize Backend & Frontend
 - CI/CD Pipeline
 - Structured Logging (Serilog)
 
